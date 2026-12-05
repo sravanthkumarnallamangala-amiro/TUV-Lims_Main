@@ -1,0 +1,196 @@
+.home-hero.hero-banners {
+  min-height: min(54rem, calc(100svh - 5.5rem));
+  padding-block: clamp(4rem, 8vh, 7rem);
+  border-bottom: 1px solid rgb(255 255 255 / .07);
+  background:
+    radial-gradient(ellipse at 68% 47%, rgb(231 163 0 / .09), transparent 34rem),
+    radial-gradient(ellipse at 95% 15%, rgb(59 201 219 / .055), transparent 28rem),
+    linear-gradient(145deg, #0d0e10 8%, #101113 54%, #0b0c0e);
+}
+
+.hero-banners .premium-hero__layout {
+  min-height: 0;
+  grid-template-columns: minmax(0, .94fr) minmax(0, 1.06fr);
+  gap: clamp(2rem, 5vw, 5rem);
+}
+
+.hero-banners .premium-hero__content { max-width: 41rem; }
+.hero-banners .premium-hero__eyebrow {
+  gap: .75rem;
+  margin-bottom: 1.8rem;
+  color: #d3b46d;
+  font-size: .68rem;
+  letter-spacing: .16em;
+}
+.hero-banners .premium-hero__eyebrow > span {
+  width: 1.65rem;
+  height: 1px;
+  border-radius: 0;
+  background: #d3b46d;
+  box-shadow: none;
+}
+.hero-banners .premium-hero__content h1 {
+  max-width: 10ch;
+  font-size: clamp(3.75rem, 6.4vw, 6.3rem);
+  letter-spacing: -.075em;
+  line-height: .96;
+}
+.hero-banners .premium-hero__content h1 strong {
+  max-width: 10ch;
+  font-size: inherit;
+  font-weight: 650;
+  text-wrap: pretty;
+}
+.hero-banners .premium-hero__content h1 > span {
+  margin-top: .5rem;
+  color: #d4b768;
+  font-size: clamp(2.4rem, 4.2vw, 4.05rem);
+  font-weight: 550;
+  letter-spacing: -.065em;
+  line-height: 1.05;
+}
+.hero-banners .premium-hero__description {
+  max-width: 33rem;
+  margin-top: 1.7rem;
+  color: #a7a9ac;
+  font-size: clamp(1.02rem, 1.25vw, 1.15rem);
+  line-height: 1.75;
+}
+.hero-banners .premium-hero__actions {
+  align-items: center;
+  gap: 1.35rem;
+  margin-top: 1.8rem;
+}
+.hero-explore-link {
+  display: inline-flex;
+  min-height: 48px;
+  align-items: center;
+  gap: .6rem;
+  color: #dedfdf;
+  font-size: .92rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 180ms ease;
+}
+.hero-explore-link:hover { color: #e7c77c; }
+.hero-explore-link span { color: #d3b46d; font-size: 1.05rem; }
+.hero-explore-link:focus-visible {
+  border-radius: 2px;
+  outline: 2px solid #d3b46d;
+  outline-offset: 4px;
+}
+.hero-banners .premium-hero__trust {
+  gap: .75rem 1.4rem;
+  margin-top: 2rem;
+}
+.hero-banners .premium-hero__trust li {
+  color: #96999d;
+  font-size: .78rem;
+  font-weight: 500;
+}
+.hero-banners .premium-hero__trust li > span {
+  border: 0;
+  background: none;
+  color: #d3b46d;
+  font-size: .85rem;
+}
+.hero-banners .ai-architecture {
+  min-height: 510px;
+  border: 1px solid rgb(255 255 255 / .075);
+  border-radius: 1.6rem;
+  background:
+    radial-gradient(ellipse at 50% 49%, rgb(231 163 0 / .075), transparent 54%),
+    linear-gradient(145deg, rgb(255 255 255 / .025), transparent 72%);
+  box-shadow: 0 2rem 6rem rgb(0 0 0 / .22), inset 0 1px rgb(255 255 255 / .035);
+}
+.hero-banners .ai-architecture__grid {
+  inset: 0;
+  border-radius: inherit;
+  background-size: 48px 48px;
+  opacity: .48;
+}
+.hero-banners .ai-architecture__halo { width: 21rem; height: 21rem; }
+.hero-banners .ai-architecture__core { width: 184px; }
+.hero-banners .ai-architecture__module { width: 152px; }
+.hero-banners .ai-architecture__module--ai { left: 3%; }
+.hero-banners .ai-architecture__module--software { right: 3%; }
+.hero-banners .ai-architecture__module--voice { left: 1%; }
+.hero-banners .ai-architecture__module--automation { right: 1%; }
+.hero-banners .ai-architecture__module--cloud { left: 5%; }
+.hero-banners .ai-architecture__module--data { right: 5%; }
+.hero-banners__controls {
+  justify-content: flex-start;
+  gap: .4rem;
+  margin-top: 1.6rem;
+}
+.hero-banners__controls button {
+  gap: .6rem;
+  min-height: 42px;
+  padding-inline: .8rem;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  color: #96999d;
+  transition: color 180ms ease, background 180ms ease, border-color 180ms ease;
+}
+.hero-banners__controls button:hover {
+  border-color: rgb(255 255 255 / .1);
+  color: #e5e5e5;
+}
+.hero-banners__controls [aria-pressed="true"] {
+  border-color: rgb(211 180 109 / .22);
+  background: rgb(211 180 109 / .075);
+  color: #f0dfb8;
+}
+.hero-banners__controls button > span {
+  width: 5px;
+  height: 5px;
+  background: #777a7e;
+}
+.hero-banners__controls [aria-pressed="true"] > span { background: #d3b46d; }
+
+.navbar__inner {
+  border: 1px solid rgb(255 255 255 / .075);
+  border-radius: 999px;
+  background: rgb(17 18 20 / .78);
+  box-shadow: 0 1rem 3rem rgb(0 0 0 / .2), inset 0 1px rgb(255 255 255 / .035);
+  backdrop-filter: blur(18px);
+}
+.navbar__link[aria-current="page"] {
+  border-color: rgb(211 180 109 / .22);
+  color: #f0dfb8;
+  background: rgb(211 180 109 / .075);
+}
+
+@media (max-width: 63.999rem) {
+  .home-hero.hero-banners { min-height: 0; padding-block: 4rem 3.5rem; }
+  .hero-banners .premium-hero__layout { grid-template-columns: minmax(0, 1fr); gap: 2.5rem; }
+  .hero-banners .premium-hero__content { max-width: 44rem; }
+  .hero-banners .premium-hero__content h1 { max-width: 12ch; }
+  .hero-banners .premium-hero__content h1 strong { max-width: 12ch; }
+  .hero-banners .ai-architecture { width: min(100%, 38rem); min-height: 510px; justify-self: center; }
+  .hero-banners__controls { justify-content: center; }
+}
+
+@media (max-width: 47.999rem) {
+  .home-hero.hero-banners { padding-block: 3rem 2.5rem; }
+  .hero-banners .premium-hero__content h1 { font-size: clamp(3.25rem, 14vw, 5rem); }
+  .hero-banners .premium-hero__content h1 strong { font-size: inherit; }
+  .hero-banners .premium-hero__content h1 > span { font-size: clamp(2.2rem, 9.5vw, 3.25rem); }
+  .hero-banners .premium-hero__description { margin-top: 1.25rem; }
+  .hero-banners .premium-hero__actions { gap: .55rem; }
+  .hero-explore-link { justify-content: center; }
+  .hero-banners .ai-architecture {
+    min-height: 0;
+    padding: 1rem;
+    border-radius: 1.2rem;
+  }
+  .hero-banners__controls { justify-content: center; gap: .1rem; margin-top: 1.1rem; }
+  .hero-banners__controls button { min-width: 40px; padding-inline: .55rem; }
+  .hero-banners__controls small { display: none; }
+  .navbar__inner { border-radius: 1rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-explore-link,
+  .hero-banners__controls button { transition: none; }
+}

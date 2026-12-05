@@ -1,0 +1,161 @@
+/* Editorial polish. Preserve existing grids, diagrams, brand colors and behavior. */
+/* Informational labels are plain text, not button-shaped controls on touch screens. */
+@media (max-width: 63.999rem) {
+  body :is(.contact-trust__chip, .case-tag, .services-overview__tag, .technology-card__tag, .products-premium-hero__badge, .footer__availability > span) {
+    border: 0;
+    border-radius: 0;
+    background: none;
+    box-shadow: none;
+    padding: 4px 0;
+    min-height: 0;
+    color: #b6bac2;
+    cursor: default;
+    transform: none;
+    transition: none;
+  }
+  body :is(.services-overview__tags, .technology-card__tags, .case-tags, .contact-trust, .footer__availability) { gap: 8px 16px; }
+  body :is(.services-overview__tag, .technology-card__tag, .case-tag)::before { content: '•'; color: #e7a300; margin-right: 8px; }
+}
+.contact-redesign .contact-hero { min-height: 0; padding: 48px 0 32px; background: #0b0c0f; border-bottom: 0; }
+.contact-redesign .contact-hero::before, .contact-redesign .contact-hero::after { display: none; }
+.contact-redesign .contact-hero__layout { display: block; min-height: 0; }
+.contact-redesign .contact-hero__content { width: 100%; max-width: 800px; margin-inline: auto; gap: 16px; align-items: center; text-align: center; }
+.contact-redesign .contact-hero .page-hero__eyebrow { margin: 0; font-size: 12px; letter-spacing: .14em; justify-content: center; }
+.contact-redesign .contact-hero .page-hero__title { font-size: clamp(32px, 3.2vw, 44px); font-weight: 650; line-height: 1.15; letter-spacing: -.035em; max-width: 100%; margin: 0; }
+.contact-redesign .contact-hero .page-hero__description { max-width: 58ch; font-size: 16px; line-height: 1.7; margin: 0; color: #b6bac2; }
+.contact-redesign .contact-section { padding: 24px 0 72px; background: #0b0c0f; }
+.contact-redesign .contact-layout--premium { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: 48px; align-items: start; }
+.contact-redesign .contact-sidebar { gap: 24px; }
+.contact-redesign .contact-sidebar .section-header { margin: 0; }
+.contact-redesign .contact-sidebar .section-header__title { font-size: 28px; line-height: 1.25; }
+.contact-redesign .contact-detail { padding: 20px; border: 1px solid #ffffff12; border-radius: 12px; background: #121419; box-shadow: none; }
+.contact-redesign .contact-detail p { font-size: 15px; font-weight: 400; line-height: 1.75; color: #b6bac2; }
+.contact-redesign .contact-detail a { display: inline-block; font-size: 15px; line-height: 1.6; padding-block: 6px; overflow-wrap: anywhere; }
+.contact-redesign .contact-form-card { padding: 32px; border-radius: 20px; background: #14161b; border: 1px solid #ffffff17; box-shadow: 0 16px 40px #0002; }
+.contact-redesign .contact-form-card::before { display: none; }
+.contact-redesign .contact-form-shell { display: block; }
+.contact-redesign .contact-form { gap: 24px; }
+.contact-redesign .contact-form__title { font-size: 26px; line-height: 1.3; }
+.contact-redesign .contact-form__helper { font-size: 15px; line-height: 1.65; color: #b6bac2; }
+.contact-redesign .contact-form label { gap: 8px; font-size: 14px; color: #e2e4e9; }
+.contact-redesign .form-grid { gap: 20px; }
+.contact-redesign .contact-form :is(input, select, textarea) { width: 100%; padding: 12px 14px; font-size: 16px; font-weight: 400; }
+.contact-redesign .contact-quick__options { gap: 8px; }
+.contact-redesign .contact-quick__button, .contact-redesign .contact-product-picks__button { min-height: 44px; padding: 10px 12px; font-size: 13px; border-radius: 8px; }
+.contact-redesign .contact-form__insight { padding: 16px; background: #e7a30005; box-shadow: none; }
+.contact-redesign .contact-form__insight p { font-weight: 400; font-size: 14px; line-height: 1.65; }
+.contact-redesign .contact-trust { gap: 8px; margin-top: 24px; }
+.contact-redesign .contact-trust__chip { font-size: 12px; background: none; border-color: #ffffff12; }
+@media (max-width: 63.999rem) {
+  .contact-redesign .contact-layout--premium { grid-template-columns: minmax(0, 1fr); gap: 32px; }
+  .contact-redesign .contact-form-card { order: -1; }
+}
+@media (max-width: 47.999rem) {
+  main .contact-redesign .contact-hero { padding: 32px 0 24px; }
+  .contact-redesign .contact-form-card { padding: 20px; border-radius: 16px; }
+  .contact-redesign .form-grid { grid-template-columns: minmax(0, 1fr); }
+  .contact-redesign .contact-form__actions { align-items: stretch; flex-direction: column; gap: 12px; }
+  .contact-redesign .contact-form__submit { width: 100%; }
+  .contact-redesign .contact-form__email-link { text-align: center; padding: 12px; }
+}
+main :is(h1, h2, h3) { text-wrap: balance; }
+main :is(.section-header__description, .page-hero__description, .page-card__text) {
+  color: #b6bac2;
+  line-height: 1.7;
+  text-wrap: pretty;
+}
+main :is(.section-header, .services-section-heading) { margin-bottom: clamp(28px, 3.5vw, 48px); }
+main :is(.page-card, .services-core__card, .services-capabilities__card) {
+  border-color: rgb(255 255 255 / .09);
+  box-shadow: 0 8px 24px rgb(0 0 0 / .12);
+}
+main :is(.page-card__title, .services-core__card h3) { line-height: 1.3; letter-spacing: -.025em; }
+main .button { border-radius: 10px; font-weight: 600; transition: background-color 220ms, border-color 220ms, box-shadow 220ms; }
+:is(a, button, input, select, textarea):focus-visible { outline: 2px solid #e7a300; outline-offset: 4px; }
+main [id] { scroll-margin-top: 112px; }
+.footer-premium .footer__link { overflow-wrap: anywhere; line-height: 1.65; }
+.contact-sidebar p { overflow-wrap: anywhere; }
+.contact-form .contact-form__delivery-note { margin: 0; color: #b6bac2; font-size: 14px; line-height: 1.65; text-transform: none; letter-spacing: normal; overflow-wrap: anywhere; }
+.contact-form :is(input, select, textarea) { min-height: 48px; }
+.services-core__card > a { padding-block: 10px; }
+@media (min-width: 64rem) {
+  main .section { padding-block: clamp(64px, 6vw, 88px); }
+  main .section--compact { padding-block: 48px; }
+  main :is(.section-header__title, .services-section-heading h2) {
+    font-size: clamp(34px, 3.1vw, 44px);
+    line-height: 1.15;
+    letter-spacing: -.035em;
+  }
+  main :is(.services-premium-hero__description, .products-premium-hero__description, .about-premium-hero__description) {
+    font-size: 17px;
+    line-height: 1.75;
+    color: #b6bac2;
+    max-width: 60ch;
+  }
+}
+@media (max-width: 47.999rem) {
+  main .section { padding-block: 48px; }
+  main .section--compact { padding-block: 32px; }
+  main :is(.services-premium-hero, .products-premium-hero, .about-premium-hero, .contact-hero) { padding-block: 32px 48px; }
+  main :is(.page-card, .services-core__card) { padding: 24px; }
+  main :is(.page-card__text, .services-core__card > p, .services-core__card li) { font-size: 16px; line-height: 1.65; }
+  main .button { min-height: 48px; }
+  .footer-premium .footer__link { display: inline-block; padding-block: 6px; }
+  .services-premium-hero .solution-architecture__canvas { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); padding: 16px; gap: 12px; }
+  .services-premium-hero .solution-architecture__core,
+  .services-premium-hero .solution-architecture__foundation,
+  .services-premium-hero .solution-architecture__node--automation { grid-column: 1 / -1; }
+  .services-premium-hero .solution-architecture__node { min-width: 0; flex-direction: column; align-items: flex-start; gap: 10px; padding: 14px; }
+  .services-premium-hero .solution-architecture__node strong { font-size: 16px; }
+  .services-premium-hero .solution-architecture__node small { font-size: 14px; }
+  .services-premium-hero .solution-architecture__foundation > div { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .services-premium-hero .solution-architecture__foundation { padding: 12px; }
+  .services-premium-hero .solution-architecture__foundation p { min-width: 0; gap: 4px; padding: 8px 6px; }
+  .services-premium-hero .solution-architecture__foundation p strong { font-size: 13px; }
+  .hero-banners__controls { gap: 4px 12px; }
+}
+/* Products, company, delivery and contact: consistent surfaces and reading rhythm. */
+.products-section .product-card,
+.about-trust .about-trust__item,
+.products-audience__card,
+.about-journey-card,
+.contact-next__card {
+  border: 1px solid rgb(255 255 255 / .09);
+  border-radius: 18px;
+  background: linear-gradient(145deg, #191b20, #111317);
+  box-shadow: 0 12px 32px rgb(0 0 0 / .14), inset 0 1px rgb(255 255 255 / .025);
+}
+.products-section .product-card__title { font-size: clamp(22px, 1.8vw, 26px); line-height: 1.3; letter-spacing: -.025em; }
+.products-section .product-card__description { color: #b6bac2; font-size: 16px; line-height: 1.75; }
+.products-section .product-card__features { gap: 12px; }
+.products-section .product-card__feature { color: #c0c4cc; line-height: 1.6; }
+.products-section .product-card__cta { min-height: 48px; }
+.about-trust .about-trust__label h3 { font-size: 20px; line-height: 1.35; }
+.about-trust .about-trust__item > p { margin-top: 12px; color: #b6bac2; font-size: 16px; font-weight: 400; line-height: 1.7; }
+.process-timeline .process-timeline__item { border-color: #ffffff17; background: linear-gradient(150deg, #191b20, #111317); }
+.process-timeline .page-card__text,
+.case-showcase .section-header__description { font-size: 16px; line-height: 1.75; color: #b6bac2; }
+.page-list { line-height: 1.75; color: #b6bac2; }
+.page-list li + li { margin-top: 10px; }
+.case-tags { gap: 10px; }
+.case-tag { border-color: #ffffff17; background: #ffffff04; color: #c0c4cc; }
+.contact-form :is(input, select, textarea) { border-color: #ffffff24; background-color: #101216; border-radius: 10px; }
+.contact-form :is(input, textarea)::placeholder { color: #9299a5; opacity: 1; }
+.contact-next__card .page-card__title { font-size: 21px; }
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .products-section .product-card:hover { border-color: #e7a30040; box-shadow: 0 16px 36px #0003; transform: translateY(-2px); }
+}
+@media (max-width: 47.999rem) {
+  .products-section .product-card,
+  .about-trust .about-trust__item,
+  .products-audience__card,
+  .about-journey-card { padding: 24px; border-radius: 16px; }
+  .products-section .product-card__cta { width: 100%; }
+  .delivery-timeline__step { padding: 16px 12px; gap: 12px; }
+  .delivery-timeline__step p { line-height: 1.6; }
+  .contact-next__card .page-card__title { font-size: 20px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  main .button { transition: none; }
+}
